@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="src/Analyzer/Analyzer.csproj" Id="3bd2853c-1587-4bdf-b6f1-4e02e12fd582" />
+  <Project Path="src/Compiler.CLI/Compiler.CLI.csproj" Id="ffa89a84-33b2-477f-8cad-a035535d3dfc" />
+  <Project Path="src/Compiler/Compiler.csproj" Id="ff1f63f3-c81c-47bd-82ac-87b57c7aa35a" />
+</Solution>
